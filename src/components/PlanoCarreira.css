@@ -1,0 +1,275 @@
+.plano-carreira-section {
+  padding: 8rem 0;
+  background: linear-gradient(180deg, var(--prospere-preto) 0%, var(--prospere-cinza) 100%);
+  position: relative;
+}
+
+.plano-carreira-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.comissao-intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(220, 20, 60, 0.1);
+  border-left: 4px solid var(--prospere-vermelho);
+  border-radius: 8px;
+}
+
+.intro-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--prospere-branco);
+  font-weight: 300;
+}
+
+.intro-text strong {
+  color: var(--prospere-vermelho);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.tabs-container {
+  margin-top: 3rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: var(--prospere-branco);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.tab:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-3px);
+}
+
+.tab.active {
+  background: rgba(220, 20, 60, 0.2);
+  border-color: var(--prospere-vermelho);
+  box-shadow: 0 5px 20px rgba(220, 20, 60, 0.3);
+}
+
+.tab-icon {
+  font-size: 1.5rem;
+}
+
+.tab-title {
+  white-space: nowrap;
+}
+
+.tab-content {
+  position: relative;
+  min-height: 400px;
+}
+
+.venda-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 3rem;
+  transition: all 0.3s ease;
+}
+
+.venda-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.venda-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.venda-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  margin-bottom: 1.5rem;
+}
+
+.comissao-total {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: rgba(220, 20, 60, 0.2);
+  border: 2px solid var(--prospere-vermelho);
+  border-radius: 8px;
+}
+
+.comissao-label {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.comissao-value {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--prospere-vermelho);
+}
+
+.distribuicao-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.distribuicao-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.distribuicao-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--prospere-vermelho);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.distribuicao-card:hover::before {
+  transform: scaleX(1);
+}
+
+.distribuicao-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(220, 20, 60, 0.2);
+}
+
+.distribuicao-card.verde::before {
+  background: #10b981;
+}
+
+.distribuicao-card.azul::before {
+  background: #3b82f6;
+}
+
+.distribuicao-card.roxo::before {
+  background: #8b5cf6;
+}
+
+.distribuicao-card.vermelho::before {
+  background: var(--prospere-vermelho);
+}
+
+.avatar-container {
+  margin-bottom: 1.5rem;
+}
+
+.avatar-icon {
+  font-size: 4rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.distribuicao-card:hover .avatar-icon {
+  transform: scale(1.1);
+  background: rgba(220, 20, 60, 0.2);
+}
+
+.distribuicao-role {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  margin-bottom: 1rem;
+}
+
+.distribuicao-porcentagem {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--prospere-vermelho);
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 10px rgba(220, 20, 60, 0.3);
+}
+
+.distribuicao-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.distribuicao-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--prospere-vermelho) 0%, #ff1744 100%);
+  border-radius: 4px;
+  transition: width 0.8s ease;
+}
+
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+  }
+  
+  .tab {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .tab-title {
+    font-size: 0.8rem;
+  }
+  
+  .venda-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .venda-title {
+    font-size: 1.5rem;
+  }
+  
+  .distribuicao-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .comissao-total {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

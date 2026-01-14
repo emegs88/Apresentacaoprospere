@@ -1,0 +1,117 @@
+.quem-somos-section {
+  padding: 8rem 0;
+  background: linear-gradient(180deg, var(--prospere-preto) 0%, var(--prospere-cinza) 100%);
+  position: relative;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.quem-somos-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.section-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: var(--prospere-vermelho);
+}
+
+.quem-somos-highlight {
+  background: rgba(220, 20, 60, 0.1);
+  border-left: 4px solid var(--prospere-vermelho);
+  padding: 2.5rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.highlight-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--prospere-branco);
+}
+
+.highlight-text strong {
+  color: var(--prospere-vermelho);
+  font-weight: 700;
+}
+
+.quem-somos-papel {
+  margin-top: 2rem;
+}
+
+.papel-title {
+  font-size: 2rem;
+  color: var(--prospere-branco);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.papel-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.papel-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.papel-item:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-5px);
+}
+
+.papel-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.papel-item p {
+  font-size: 1.1rem;
+  color: var(--prospere-branco);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
+  
+  .highlight-text {
+    font-size: 1.1rem;
+  }
+  
+  .papel-items {
+    grid-template-columns: 1fr;
+  }
+}

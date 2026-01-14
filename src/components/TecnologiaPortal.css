@@ -1,0 +1,87 @@
+.tecnologia-section {
+  padding: 8rem 0;
+  background: linear-gradient(180deg, var(--prospere-preto) 0%, var(--prospere-cinza) 100%);
+  position: relative;
+}
+
+.tecnologia-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.tecnologia-intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.intro-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--prospere-vermelho);
+  margin-bottom: 1rem;
+}
+
+.intro-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--prospere-branco);
+  font-weight: 300;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.feature-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(220, 20, 60, 0.2);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-label {
+  font-size: 1.1rem;
+  color: var(--prospere-branco);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .intro-title {
+    font-size: 2rem;
+  }
+  
+  .intro-text {
+    font-size: 1.1rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}

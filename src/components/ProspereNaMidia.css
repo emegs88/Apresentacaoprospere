@@ -1,0 +1,209 @@
+.prospere-midia-section {
+  padding: 8rem 0;
+  background: var(--prospere-preto);
+  position: relative;
+}
+
+.prospere-midia-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.midia-intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.intro-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--prospere-branco);
+  font-weight: 300;
+}
+
+.patrocinios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.patrocinio-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.patrocinio-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--prospere-vermelho);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.patrocinio-card:hover::before {
+  transform: scaleX(1);
+}
+
+.patrocinio-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(220, 20, 60, 0.3);
+}
+
+.patrocinio-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.patrocinio-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--prospere-vermelho);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.patrocinio-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.patrocinio-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.patrocinio-items li {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.patrocinio-items li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--prospere-vermelho);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.midia-image {
+  margin-top: 4rem;
+  text-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+}
+
+.midia-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.midias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.midia-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.midia-card:hover {
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(220, 20, 60, 0.2);
+}
+
+.midia-card-title {
+  padding: 1.5rem;
+  background: rgba(220, 20, 60, 0.1);
+  border-bottom: 2px solid var(--prospere-vermelho);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  text-align: center;
+}
+
+.midia-card-image {
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.midia-card-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.midia-card:hover .midia-card-image img {
+  transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+  .patrocinios-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .midias-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .intro-text {
+    font-size: 1.1rem;
+  }
+  
+  .patrocinio-card {
+    padding: 2rem;
+  }
+  
+  .patrocinio-title {
+    font-size: 1.5rem;
+  }
+  
+  .midia-card-title {
+    font-size: 1.3rem;
+    padding: 1rem;
+  }
+}
