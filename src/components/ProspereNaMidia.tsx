@@ -49,6 +49,13 @@ const ProspereNaMidia: React.FC = () => {
     }
   ]
 
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id)
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' })
+    }
+  }
+
   return (
     <section id="prospere-na-midia" className="prospere-midia-section">
       <div className="container">
@@ -60,6 +67,36 @@ const ProspereNaMidia: React.FC = () => {
           transition={{ duration: 0.8 }}
         >
           <h2 className="section-title">Prospere na Mídia</h2>
+          
+          <motion.div
+            className="terra-destaque"
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <div className="terra-icon">📰</div>
+            <h3 className="terra-title">Prospere Consórcios em destaque na mídia nacional</h3>
+            <p className="terra-text">
+              A Prospere Consórcios vem sendo reconhecida nacionalmente por sua visão inovadora sobre consórcio e desenvolvimento regional. Em matéria publicada no portal <strong>Terra Economia</strong>, Emerson (fundador da Prospere) foi retratado como um <strong>visionário que está revolucionando o consórcio e sua relação com o desenvolvimento regional</strong>, inspirando um novo caminho para o mercado de consórcios no Brasil.
+            </p>
+            <div className="terra-image-container">
+              <img
+                src="/midia/terra/terra.jpg"
+                alt="Matéria do Terra sobre Emerson da Prospere"
+                className="terra-image"
+                loading="lazy"
+              />
+            </div>
+            <a
+              href="https://www.terra.com.br/economia/emerson-da-prospere-o-visionario-que-esta-revolucionando-o-consorcio-e-o-desenvolvimento-regional,e87b985ef26617622c8770e00dbadc455k110tye.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="terra-button"
+            >
+              Leia a matéria na íntegra →
+            </a>
+          </motion.div>
           
           <div className="midia-intro">
             <p className="intro-text">
@@ -107,6 +144,8 @@ const ProspereNaMidia: React.FC = () => {
                   <img
                     src={midia.image}
                     alt={midia.alt}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </motion.div>

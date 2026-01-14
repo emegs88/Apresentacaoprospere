@@ -4,12 +4,15 @@ import QuemSomos from './components/QuemSomos'
 import ResultadosComprovados from './components/ResultadosComprovados'
 import ImpactoEventosEsporte from './components/ImpactoEventosEsporte'
 import ProspereNaMidia from './components/ProspereNaMidia'
+import PorQueAncora from './components/PorQueAncora'
 import PlanoCarreira from './components/PlanoCarreira'
 import EcossistemaIndicacoes from './components/EcossistemaIndicacoes'
 import TecnologiaPortal from './components/TecnologiaPortal'
+import ProspereTech from './components/ProspereTech'
 import ProspereVida from './components/ProspereVida'
 import ChamadaFinal from './components/ChamadaFinal'
 import Navbar from './components/Navbar'
+import ScrollToTop from './components/ScrollToTop'
 
 function App() {
   return (
@@ -20,11 +23,14 @@ function App() {
       <ResultadosComprovados />
       <ImpactoEventosEsporte />
       <ProspereNaMidia />
+      <PorQueAncora />
       <PlanoCarreira />
       <EcossistemaIndicacoes />
+      <ProspereTech />
       <TecnologiaPortal />
       <ProspereVida />
       <ChamadaFinal />
+      <ScrollToTop />
     </div>
   )
 }

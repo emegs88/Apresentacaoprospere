@@ -50,24 +50,28 @@ const ChamadaFinal: React.FC = () => {
             <button
               className="btn btn-primary"
               onClick={() => scrollToSection('resultados')}
+              aria-label="Quero ser cliente"
             >
               Quero ser cliente
             </button>
             <button
               className="btn btn-secondary"
               onClick={() => scrollToSection('ecossistema')}
+              aria-label="Quero ser parceiro"
             >
               Quero ser parceiro
             </button>
             <button
               className="btn btn-outline"
               onClick={() => scrollToSection('resultados')}
+              aria-label="Quero investir"
             >
               Quero investir
             </button>
             <button
               className="btn btn-outline"
               onClick={() => scrollToSection('impacto')}
+              aria-label="Conhecer projetos"
             >
               Conhecer projetos
             </button>
@@ -83,6 +87,9 @@ const ChamadaFinal: React.FC = () => {
                 src="/logos/Camada 3.png" 
                 alt="Prospere Consórcios" 
                 className="footer-logo-image"
+                loading="lazy"
+                width="250"
+                height="60"
               />
             </div>
             <div className="footer-text">

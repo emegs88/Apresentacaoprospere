@@ -32,8 +32,11 @@ const HeroSection: React.FC = () => {
           >
             <img 
               src="/logos/Camada 3.png" 
-              alt="Prospere Consórcios" 
+              alt="Prospere Consórcios - Representante especializada em consórcios" 
               className="hero-logo"
+              loading="eager"
+              width="600"
+              height="200"
             />
           </motion.div>
           
@@ -65,24 +68,28 @@ const HeroSection: React.FC = () => {
             <button
               className="btn btn-primary"
               onClick={() => scrollToSection('ecossistema')}
+              aria-label="Conheça nosso ecossistema"
             >
               Conheça nosso ecossistema
             </button>
             <button
               className="btn btn-secondary"
               onClick={() => scrollToSection('resultados')}
+              aria-label="Ver resultados"
             >
               Resultados
             </button>
             <button
               className="btn btn-outline"
               onClick={() => scrollToSection('impacto')}
+              aria-label="Conhecer projetos"
             >
               Projetos
             </button>
             <button
               className="btn btn-outline"
               onClick={() => scrollToSection('prospere-vida')}
+              aria-label="Conhecer Prospere Vida"
             >
               Prospere Vida
             </button>
