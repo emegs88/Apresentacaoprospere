@@ -108,6 +108,64 @@
   transform-origin: center;
 }
 
+/* Ecosystem Pilares */
+.ecosystem-pilares {
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: 2px solid rgba(220, 20, 60, 0.3);
+}
+
+.pilares-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.pilar-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.pilar-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(220, 20, 60, 0.2);
+}
+
+.pilar-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.pilar-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--prospere-vermelho);
+  margin-bottom: 1rem;
+}
+
+.pilar-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+}
+
 @media (max-width: 768px) {
   .beneficios-grid {
     grid-template-columns: 1fr;
@@ -123,5 +181,13 @@
   
   .flow-element {
     min-width: 200px;
+  }
+  
+  .pilares-title {
+    font-size: 2rem;
+  }
+  
+  .pilares-grid {
+    grid-template-columns: 1fr;
   }
 }

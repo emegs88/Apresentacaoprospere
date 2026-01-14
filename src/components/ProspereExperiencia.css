@@ -1,0 +1,437 @@
+.prospere-experiencia-section {
+  padding: 8rem 0;
+  background: linear-gradient(180deg, var(--prospere-preto) 0%, var(--prospere-cinza) 100%);
+  position: relative;
+}
+
+.prospere-experiencia-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.experiencia-hero {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, rgba(220, 20, 60, 0.15) 0%, rgba(220, 20, 60, 0.05) 100%);
+  border: 2px solid var(--prospere-vermelho);
+  border-radius: 16px;
+}
+
+.experiencia-hero-image-container {
+  margin: 0 auto 2rem;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experiencia-hero-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(220, 20, 60, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experiencia-hero-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 25px 70px rgba(220, 20, 60, 0.4);
+  border-color: var(--prospere-vermelho);
+}
+
+.experiencia-premium-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem 2rem;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(220, 20, 60, 0.3);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.badge-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+}
+
+.badge-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  line-height: 1.2;
+}
+
+.badge-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.4;
+}
+
+.experiencia-hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.experiencia-hero-subtitle {
+  font-size: 1.8rem;
+  color: var(--prospere-vermelho);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.experiencia-hero-description {
+  font-size: 1.4rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 300;
+  font-style: italic;
+}
+
+/* Estatísticas */
+.estatisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.estatistica-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.estatistica-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--prospere-vermelho);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.estatistica-card:hover::before {
+  transform: scaleX(1);
+}
+
+.estatistica-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(220, 20, 60, 0.3);
+}
+
+.estatistica-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.estatistica-value {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--prospere-vermelho);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.estatistica-label {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+}
+
+/* Ecosystem */
+.ecosystem-section {
+  margin-top: 4rem;
+}
+
+.ecosystem-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.ecosystem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.ecosystem-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.ecosystem-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(220, 20, 60, 0.2);
+}
+
+.ecosystem-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.ecosystem-card-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--prospere-vermelho);
+  margin-bottom: 1rem;
+}
+
+.ecosystem-card-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+}
+
+/* Clube de Benefícios */
+.clube-section {
+  margin-top: 4rem;
+}
+
+.clube-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.clube-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.clube-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.clube-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.clube-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--prospere-vermelho);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.clube-card:hover::before {
+  transform: scaleY(1);
+}
+
+.clube-card:hover {
+  background: rgba(220, 20, 60, 0.1);
+  border-color: var(--prospere-vermelho);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(220, 20, 60, 0.2);
+}
+
+.clube-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.clube-icon {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.clube-card-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  line-height: 1.3;
+}
+
+.clube-card-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.clube-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.clube-features li {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.clube-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--prospere-vermelho);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* CTA */
+.experiencia-cta {
+  margin-top: 4rem;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, rgba(220, 20, 60, 0.15) 0%, rgba(220, 20, 60, 0.05) 100%);
+  border: 2px solid var(--prospere-vermelho);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--prospere-branco);
+  margin-bottom: 1rem;
+}
+
+.cta-description {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-buttons .btn {
+  min-width: 220px;
+  padding: 1.2rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .experiencia-hero {
+    padding: 2rem 1.5rem;
+  }
+  
+  .experiencia-hero-title {
+    font-size: 2rem;
+  }
+  
+  .experiencia-hero-subtitle {
+    font-size: 1.4rem;
+  }
+  
+  .experiencia-hero-description {
+    font-size: 1.2rem;
+  }
+  
+  .estatisticas-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .estatistica-value {
+    font-size: 2.2rem;
+  }
+  
+  .ecosystem-title,
+  .clube-title {
+    font-size: 2rem;
+  }
+  
+  .ecosystem-grid,
+  .clube-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .clube-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .cta-description {
+    font-size: 1.1rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+  }
+  
+  .cta-buttons .btn {
+    width: 100%;
+  }
+}

@@ -99,8 +99,22 @@ const ProspereTech: React.FC = () => {
           transition={{ duration: 0.8 }}
         >
           {/* Hero */}
-          <div className="tech-hero">
+          <motion.div
+            className="tech-hero"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
             <h2 className="section-title">Tecnologia Prospere</h2>
+            <div className="tech-hero-image-container">
+              <img
+                src="/tech/hero/hero.jpg"
+                alt="Tecnologia Prospere - Ecossistema digital"
+                className="tech-hero-image"
+                loading="eager"
+              />
+            </div>
             <h3 className="tech-hero-title">
               O primeiro ecossistema digital focado em <strong>simulação real, venda estruturada e acumulação patrimonial</strong> via consórcio.
             </h3>
@@ -113,7 +127,7 @@ const ProspereTech: React.FC = () => {
                 Tecnologia para Administradoras
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* Problema do Mercado */}
           <motion.div
@@ -126,6 +140,14 @@ const ProspereTech: React.FC = () => {
             <div className="section-header">
               <div className="section-number">1</div>
               <h3 className="section-card-title">O Problema do Mercado</h3>
+            </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/problema/problema.jpg"
+                alt="Problemas do mercado de consórcio"
+                className="section-image"
+                loading="lazy"
+              />
             </div>
             <p className="section-description">
               O mercado de consórcio hoje sofre com:
@@ -162,6 +184,14 @@ const ProspereTech: React.FC = () => {
               <div className="section-number">2</div>
               <h3 className="section-card-title">A Solução Prospere</h3>
             </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/solucao/ecossistema.jpg"
+                alt="Ecossistema tecnológico Prospere"
+                className="section-image"
+                loading="lazy"
+              />
+            </div>
             <p className="section-description">
               A Prospere está implantando um <strong>ecossistema tecnológico próprio</strong>, que conecta:
             </p>
@@ -194,6 +224,14 @@ const ProspereTech: React.FC = () => {
             <div className="section-header">
               <div className="section-number">3</div>
               <h3 className="section-card-title">Simulador Prospere — O Coração do Sistema</h3>
+            </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/simulador/dashboard.jpg"
+                alt="Simulador financeiro avançado Prospere"
+                className="section-image"
+                loading="lazy"
+              />
             </div>
             <p className="section-description">
               O simulador da Prospere vai além da parcela. Ele entrega:
@@ -229,6 +267,14 @@ const ProspereTech: React.FC = () => {
             <div className="section-header">
               <div className="section-number">4</div>
               <h3 className="section-card-title">Plataforma de Cotas Contempladas</h3>
+            </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/cotas/cotas.jpg"
+                alt="Plataforma de venda de cotas contempladas"
+                className="section-image"
+                loading="lazy"
+              />
             </div>
             <p className="section-description">
               Ambiente exclusivo para:
@@ -276,6 +322,14 @@ const ProspereTech: React.FC = () => {
               <div className="section-number">5</div>
               <h3 className="section-card-title">Portal do Cliente — Visão de Patrimônio</h3>
             </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/portal/patrimonio.jpg"
+                alt="Portal do cliente - Dashboard de patrimônio"
+                className="section-image"
+                loading="lazy"
+              />
+            </div>
             <p className="section-description">
               Área exclusiva onde o cliente visualiza:
             </p>
@@ -310,6 +364,14 @@ const ProspereTech: React.FC = () => {
             <div className="section-header">
               <div className="section-number">6</div>
               <h3 className="section-card-title">Painel Administrativo</h3>
+            </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/admin/indicadores.jpg"
+                alt="Painel administrativo Prospere"
+                className="section-image"
+                loading="lazy"
+              />
             </div>
             <p className="section-description">
               Painel interno da Prospere com:
@@ -346,6 +408,14 @@ const ProspereTech: React.FC = () => {
               <div className="section-number">7</div>
               <h3 className="section-card-title">Por que uma Integração Exclusiva?</h3>
             </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/beneficios/beneficios.jpg"
+                alt="Benefícios da tecnologia Prospere"
+                className="section-image"
+                loading="lazy"
+              />
+            </div>
             <div className="beneficios-grid">
               {beneficios.map((beneficio, index) => (
                 <motion.div
@@ -375,6 +445,14 @@ const ProspereTech: React.FC = () => {
             <div className="section-header">
               <div className="section-number">8</div>
               <h3 className="section-card-title">Visão de Futuro</h3>
+            </div>
+            <div className="section-image-container">
+              <img
+                src="/tech/visao/ecossistema-futuro.jpg"
+                alt="Visão de futuro da tecnologia Prospere"
+                className="section-image"
+                loading="lazy"
+              />
             </div>
             <p className="section-description">
               A tecnologia Prospere nasce para ser:

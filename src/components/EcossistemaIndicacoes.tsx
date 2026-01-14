@@ -21,6 +21,27 @@ const EcossistemaIndicacoes: React.FC = () => {
     'Crescimento orgânico do ecossistema patrimonial'
   ]
 
+  const ecosystemPilares = [
+    {
+      id: 1,
+      title: 'Prospere Consórcios',
+      description: 'Núcleo do projeto. Fechamento de negócios, captação de investidores e grandes cotas.',
+      icon: '💰'
+    },
+    {
+      id: 2,
+      title: 'Prospere Imóveis',
+      description: 'Captação de imóveis premium, parcerias estratégicas e lançamentos exclusivos.',
+      icon: '🏠'
+    },
+    {
+      id: 3,
+      title: 'Prospere Esportes',
+      description: 'Ativação de marca, network com atletas e oportunidades de patrocínio esportivo.',
+      icon: '⚽'
+    }
+  ]
+
   return (
     <section id="ecossistema" className="ecossistema-section">
       <div className="container">
@@ -84,6 +105,33 @@ const EcossistemaIndicacoes: React.FC = () => {
               ))}
             </div>
           </div>
+
+          {/* Prospere Ecosystem */}
+          <motion.div
+            className="ecosystem-pilares"
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <h3 className="pilares-title">Prospere Ecosystem</h3>
+            <div className="pilares-grid">
+              {ecosystemPilares.map((pilar, index) => (
+                <motion.div
+                  key={pilar.id}
+                  className="pilar-card"
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                >
+                  <div className="pilar-icon">{pilar.icon}</div>
+                  <h4 className="pilar-title">{pilar.title}</h4>
+                  <p className="pilar-description">{pilar.description}</p>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
         </motion.div>
       </div>
     </section>

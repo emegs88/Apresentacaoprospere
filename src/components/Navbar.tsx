@@ -48,6 +48,7 @@ const Navbar: React.FC = () => {
           <a onClick={() => scrollToSection('por-que-ancora')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('por-que-ancora')}>Modelo Prospere</a>
           <a onClick={() => scrollToSection('plano-carreira')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('plano-carreira')}>Carreira</a>
           <a onClick={() => scrollToSection('ecossistema')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('ecossistema')}>Ecossistema</a>
+          <a onClick={() => scrollToSection('prospere-experiencia')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-experiencia')}>Experiência</a>
           <a onClick={() => scrollToSection('prospere-tech')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-tech')}>Tecnologia</a>
           <a onClick={() => scrollToSection('prospere-vida')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-vida')}>Prospere Vida</a>
         </nav>
@@ -81,6 +82,7 @@ const Navbar: React.FC = () => {
             <a onClick={() => scrollToSection('por-que-ancora')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('por-que-ancora')}>Modelo Prospere</a>
             <a onClick={() => scrollToSection('plano-carreira')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('plano-carreira')}>Carreira</a>
             <a onClick={() => scrollToSection('ecossistema')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('ecossistema')}>Ecossistema</a>
+            <a onClick={() => scrollToSection('prospere-experiencia')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-experiencia')}>Experiência</a>
             <a onClick={() => scrollToSection('prospere-tech')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-tech')}>Tecnologia</a>
             <a onClick={() => scrollToSection('prospere-vida')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && scrollToSection('prospere-vida')}>Prospere Vida</a>
           </motion.nav>

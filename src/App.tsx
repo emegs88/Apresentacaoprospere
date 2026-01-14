@@ -9,6 +9,7 @@ import PlanoCarreira from './components/PlanoCarreira'
 import EcossistemaIndicacoes from './components/EcossistemaIndicacoes'
 import TecnologiaPortal from './components/TecnologiaPortal'
 import ProspereTech from './components/ProspereTech'
+import ProspereExperiencia from './components/ProspereExperiencia'
 import ProspereVida from './components/ProspereVida'
 import ChamadaFinal from './components/ChamadaFinal'
 import Navbar from './components/Navbar'
@@ -26,6 +27,7 @@ function App() {
       <PorQueAncora />
       <PlanoCarreira />
       <EcossistemaIndicacoes />
+      <ProspereExperiencia />
       <ProspereTech />
       <TecnologiaPortal />
       <ProspereVida />
